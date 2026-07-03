@@ -113,7 +113,7 @@ tokenize-rt==4.2.1
 toml==0.10.2
 tomli==2.0.1
 tomlkit==0.11.4
-tornado==6.2
+tornado==6.5.7
 traitlets==5.4.0
 twine==4.0.1
 typing_extensions==4.3.0
